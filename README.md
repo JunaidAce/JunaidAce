@@ -8,7 +8,7 @@
 <pre>
     🎓 Cybersecurity Student • Junior Pentester
     🔐 Web Application Security • VAPT
-    🧠 OWASP Top 10 • Recon • Web Exploitation
+    🧠 OWASP Top 10 
     🎮 Gaming
 </pre>
 <br>
