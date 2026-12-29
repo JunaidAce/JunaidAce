@@ -24,7 +24,6 @@
   <img height="32" src="https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge&logo=hackerone&logoColor=white" />
   <img height="32" src="https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge&logo=protonvpn&logoColor=white" />
   <img height="32" src="https://img.shields.io/badge/Bug_Bounty-2EC4B6?style=for-the-badge&logo=bugcrowd&logoColor=black" />
-  <img height="32" src="https://img.shields.io/badge/Digital_Forensics-4A148C?style=for-the-badge" />
   <img height="32" src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" />
   <img height="32" src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
   <img height="32" src="https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white" />
