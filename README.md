@@ -28,7 +28,7 @@
   <img height="32" src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=portswigger&logoColor=white" />
   <img height="32" src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
   <img height="32" src="https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img height="32" src="https://img.shields.io/badge/Password_Cracking-8B0000?style=for-the-badge&logo=hashnode&logoColor=white" />
+  
 </p>
 
 </div>
