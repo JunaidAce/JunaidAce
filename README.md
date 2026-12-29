@@ -14,7 +14,6 @@
 <br>
 
 ## Skills & Tools
-
 <p align="center" style="display:flex; flex-wrap:wrap; gap:8px;">
   <img height="32" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" />
   <img height="32" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
